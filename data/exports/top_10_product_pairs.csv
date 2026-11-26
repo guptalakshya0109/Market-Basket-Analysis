@@ -1,0 +1,11 @@
+ProductID_A,Product_A,ProductID_B,Product_B,Product_Pair,Pair_Count,Support
+P102,Brown Bread 400g,P103,Salted Butter 250g,Brown Bread 400g - Salted Butter 250g,457,0.224902
+P101,Whole Milk 1L,P110,White Sugar 1kg,Whole Milk 1L - White Sugar 1kg,301,0.14813
+P102,Brown Bread 400g,P114,Strawberry Jam 340g,Brown Bread 400g - Strawberry Jam 340g,215,0.105807
+P103,Salted Butter 250g,P114,Strawberry Jam 340g,Salted Butter 250g - Strawberry Jam 340g,210,0.103346
+P101,Whole Milk 1L,P103,Salted Butter 250g,Whole Milk 1L - Salted Butter 250g,207,0.10187
+P101,Whole Milk 1L,P102,Brown Bread 400g,Whole Milk 1L - Brown Bread 400g,198,0.097441
+P106,Organic Bananas 1kg,P112,Greek Yogurt 500g,Organic Bananas 1kg - Greek Yogurt 500g,183,0.090059
+P116,Potato Chips 150g,P118,Sparkling Water 1.5L,Potato Chips 150g - Sparkling Water 1.5L,181,0.089075
+P112,Greek Yogurt 500g,P113,Rolled Oats 1kg,Greek Yogurt 500g - Rolled Oats 1kg,180,0.088583
+P103,Salted Butter 250g,P104,Farm Eggs 12pk,Salted Butter 250g - Farm Eggs 12pk,176,0.086614

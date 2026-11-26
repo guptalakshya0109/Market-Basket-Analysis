@@ -1,0 +1,254 @@
+ProductID_A,Product_A,ProductID_B,Product_B,Product_Pair,Pair_Count,Support
+P102,Brown Bread 400g,P103,Salted Butter 250g,Brown Bread 400g - Salted Butter 250g,457,0.224902
+P101,Whole Milk 1L,P110,White Sugar 1kg,Whole Milk 1L - White Sugar 1kg,301,0.14813
+P102,Brown Bread 400g,P114,Strawberry Jam 340g,Brown Bread 400g - Strawberry Jam 340g,215,0.105807
+P103,Salted Butter 250g,P114,Strawberry Jam 340g,Salted Butter 250g - Strawberry Jam 340g,210,0.103346
+P101,Whole Milk 1L,P103,Salted Butter 250g,Whole Milk 1L - Salted Butter 250g,207,0.10187
+P101,Whole Milk 1L,P102,Brown Bread 400g,Whole Milk 1L - Brown Bread 400g,198,0.097441
+P106,Organic Bananas 1kg,P112,Greek Yogurt 500g,Organic Bananas 1kg - Greek Yogurt 500g,183,0.090059
+P116,Potato Chips 150g,P118,Sparkling Water 1.5L,Potato Chips 150g - Sparkling Water 1.5L,181,0.089075
+P112,Greek Yogurt 500g,P113,Rolled Oats 1kg,Greek Yogurt 500g - Rolled Oats 1kg,180,0.088583
+P103,Salted Butter 250g,P104,Farm Eggs 12pk,Salted Butter 250g - Farm Eggs 12pk,176,0.086614
+P106,Organic Bananas 1kg,P113,Rolled Oats 1kg,Organic Bananas 1kg - Rolled Oats 1kg,174,0.08563
+P102,Brown Bread 400g,P104,Farm Eggs 12pk,Brown Bread 400g - Farm Eggs 12pk,173,0.085138
+P101,Whole Milk 1L,P108,Arabica Coffee 250g,Whole Milk 1L - Arabica Coffee 250g,173,0.085138
+P108,Arabica Coffee 250g,P110,White Sugar 1kg,Arabica Coffee 250g - White Sugar 1kg,161,0.079232
+P101,Whole Milk 1L,P109,English Tea Bags 100pk,Whole Milk 1L - English Tea Bags 100pk,158,0.077756
+P109,English Tea Bags 100pk,P110,White Sugar 1kg,English Tea Bags 100pk - White Sugar 1kg,149,0.073327
+P103,Salted Butter 250g,P112,Greek Yogurt 500g,Salted Butter 250g - Greek Yogurt 500g,73,0.035925
+P102,Brown Bread 400g,P105,Cheddar Cheese 200g,Brown Bread 400g - Cheddar Cheese 200g,72,0.035433
+P101,Whole Milk 1L,P105,Cheddar Cheese 200g,Whole Milk 1L - Cheddar Cheese 200g,69,0.033957
+P103,Salted Butter 250g,P106,Organic Bananas 1kg,Salted Butter 250g - Organic Bananas 1kg,66,0.03248
+P101,Whole Milk 1L,P114,Strawberry Jam 340g,Whole Milk 1L - Strawberry Jam 340g,66,0.03248
+P101,Whole Milk 1L,P104,Farm Eggs 12pk,Whole Milk 1L - Farm Eggs 12pk,64,0.031496
+P103,Salted Butter 250g,P105,Cheddar Cheese 200g,Salted Butter 250g - Cheddar Cheese 200g,63,0.031004
+P102,Brown Bread 400g,P112,Greek Yogurt 500g,Brown Bread 400g - Greek Yogurt 500g,61,0.03002
+P101,Whole Milk 1L,P112,Greek Yogurt 500g,Whole Milk 1L - Greek Yogurt 500g,61,0.03002
+P103,Salted Butter 250g,P113,Rolled Oats 1kg,Salted Butter 250g - Rolled Oats 1kg,60,0.029528
+P102,Brown Bread 400g,P110,White Sugar 1kg,Brown Bread 400g - White Sugar 1kg,59,0.029035
+P101,Whole Milk 1L,P106,Organic Bananas 1kg,Whole Milk 1L - Organic Bananas 1kg,59,0.029035
+P101,Whole Milk 1L,P113,Rolled Oats 1kg,Whole Milk 1L - Rolled Oats 1kg,58,0.028543
+P102,Brown Bread 400g,P120,Toilet Paper 6pk,Brown Bread 400g - Toilet Paper 6pk,57,0.028051
+P103,Salted Butter 250g,P110,White Sugar 1kg,Salted Butter 250g - White Sugar 1kg,57,0.028051
+P102,Brown Bread 400g,P115,Peanut Butter 400g,Brown Bread 400g - Peanut Butter 400g,56,0.027559
+P102,Brown Bread 400g,P116,Potato Chips 150g,Brown Bread 400g - Potato Chips 150g,56,0.027559
+P101,Whole Milk 1L,P120,Toilet Paper 6pk,Whole Milk 1L - Toilet Paper 6pk,56,0.027559
+P102,Brown Bread 400g,P107,Crisp Apples 1kg,Brown Bread 400g - Crisp Apples 1kg,55,0.027067
+P103,Salted Butter 250g,P120,Toilet Paper 6pk,Salted Butter 250g - Toilet Paper 6pk,55,0.027067
+P102,Brown Bread 400g,P106,Organic Bananas 1kg,Brown Bread 400g - Organic Bananas 1kg,54,0.026575
+P103,Salted Butter 250g,P118,Sparkling Water 1.5L,Salted Butter 250g - Sparkling Water 1.5L,54,0.026575
+P101,Whole Milk 1L,P107,Crisp Apples 1kg,Whole Milk 1L - Crisp Apples 1kg,54,0.026575
+P102,Brown Bread 400g,P109,English Tea Bags 100pk,Brown Bread 400g - English Tea Bags 100pk,51,0.025098
+P103,Salted Butter 250g,P111,Flour All Purpose 1kg,Salted Butter 250g - Flour All Purpose 1kg,51,0.025098
+P102,Brown Bread 400g,P119,Orange Juice 1L,Brown Bread 400g - Orange Juice 1L,50,0.024606
+P105,Cheddar Cheese 200g,P116,Potato Chips 150g,Cheddar Cheese 200g - Potato Chips 150g,50,0.024606
+P104,Farm Eggs 12pk,P110,White Sugar 1kg,Farm Eggs 12pk - White Sugar 1kg,50,0.024606
+P103,Salted Butter 250g,P107,Crisp Apples 1kg,Salted Butter 250g - Crisp Apples 1kg,50,0.024606
+P101,Whole Milk 1L,P115,Peanut Butter 400g,Whole Milk 1L - Peanut Butter 400g,50,0.024606
+P102,Brown Bread 400g,P108,Arabica Coffee 250g,Brown Bread 400g - Arabica Coffee 250g,49,0.024114
+P103,Salted Butter 250g,P108,Arabica Coffee 250g,Salted Butter 250g - Arabica Coffee 250g,49,0.024114
+P103,Salted Butter 250g,P119,Orange Juice 1L,Salted Butter 250g - Orange Juice 1L,49,0.024114
+P103,Salted Butter 250g,P115,Peanut Butter 400g,Salted Butter 250g - Peanut Butter 400g,49,0.024114
+P101,Whole Milk 1L,P116,Potato Chips 150g,Whole Milk 1L - Potato Chips 150g,49,0.024114
+P101,Whole Milk 1L,P118,Sparkling Water 1.5L,Whole Milk 1L - Sparkling Water 1.5L,49,0.024114
+P102,Brown Bread 400g,P118,Sparkling Water 1.5L,Brown Bread 400g - Sparkling Water 1.5L,48,0.023622
+P104,Farm Eggs 12pk,P114,Strawberry Jam 340g,Farm Eggs 12pk - Strawberry Jam 340g,48,0.023622
+P110,White Sugar 1kg,P112,Greek Yogurt 500g,White Sugar 1kg - Greek Yogurt 500g,48,0.023622
+P102,Brown Bread 400g,P111,Flour All Purpose 1kg,Brown Bread 400g - Flour All Purpose 1kg,47,0.02313
+P103,Salted Butter 250g,P109,English Tea Bags 100pk,Salted Butter 250g - English Tea Bags 100pk,47,0.02313
+P102,Brown Bread 400g,P113,Rolled Oats 1kg,Brown Bread 400g - Rolled Oats 1kg,46,0.022638
+P104,Farm Eggs 12pk,P106,Organic Bananas 1kg,Farm Eggs 12pk - Organic Bananas 1kg,46,0.022638
+P104,Farm Eggs 12pk,P113,Rolled Oats 1kg,Farm Eggs 12pk - Rolled Oats 1kg,46,0.022638
+P104,Farm Eggs 12pk,P118,Sparkling Water 1.5L,Farm Eggs 12pk - Sparkling Water 1.5L,46,0.022638
+P106,Organic Bananas 1kg,P116,Potato Chips 150g,Organic Bananas 1kg - Potato Chips 150g,45,0.022146
+P106,Organic Bananas 1kg,P110,White Sugar 1kg,Organic Bananas 1kg - White Sugar 1kg,45,0.022146
+P105,Cheddar Cheese 200g,P110,White Sugar 1kg,Cheddar Cheese 200g - White Sugar 1kg,44,0.021654
+P107,Crisp Apples 1kg,P110,White Sugar 1kg,Crisp Apples 1kg - White Sugar 1kg,44,0.021654
+P104,Farm Eggs 12pk,P112,Greek Yogurt 500g,Farm Eggs 12pk - Greek Yogurt 500g,44,0.021654
+P104,Farm Eggs 12pk,P116,Potato Chips 150g,Farm Eggs 12pk - Potato Chips 150g,44,0.021654
+P104,Farm Eggs 12pk,P105,Cheddar Cheese 200g,Farm Eggs 12pk - Cheddar Cheese 200g,43,0.021161
+P104,Farm Eggs 12pk,P107,Crisp Apples 1kg,Farm Eggs 12pk - Crisp Apples 1kg,43,0.021161
+P106,Organic Bananas 1kg,P107,Crisp Apples 1kg,Organic Bananas 1kg - Crisp Apples 1kg,43,0.021161
+P101,Whole Milk 1L,P111,Flour All Purpose 1kg,Whole Milk 1L - Flour All Purpose 1kg,42,0.020669
+P105,Cheddar Cheese 200g,P108,Arabica Coffee 250g,Cheddar Cheese 200g - Arabica Coffee 250g,41,0.020177
+P105,Cheddar Cheese 200g,P118,Sparkling Water 1.5L,Cheddar Cheese 200g - Sparkling Water 1.5L,41,0.020177
+P106,Organic Bananas 1kg,P118,Sparkling Water 1.5L,Organic Bananas 1kg - Sparkling Water 1.5L,41,0.020177
+P110,White Sugar 1kg,P113,Rolled Oats 1kg,White Sugar 1kg - Rolled Oats 1kg,41,0.020177
+P101,Whole Milk 1L,P119,Orange Juice 1L,Whole Milk 1L - Orange Juice 1L,41,0.020177
+P107,Crisp Apples 1kg,P116,Potato Chips 150g,Crisp Apples 1kg - Potato Chips 150g,40,0.019685
+P112,Greek Yogurt 500g,P118,Sparkling Water 1.5L,Greek Yogurt 500g - Sparkling Water 1.5L,40,0.019685
+P103,Salted Butter 250g,P116,Potato Chips 150g,Salted Butter 250g - Potato Chips 150g,40,0.019685
+P105,Cheddar Cheese 200g,P107,Crisp Apples 1kg,Cheddar Cheese 200g - Crisp Apples 1kg,39,0.019193
+P113,Rolled Oats 1kg,P116,Potato Chips 150g,Rolled Oats 1kg - Potato Chips 150g,39,0.019193
+P105,Cheddar Cheese 200g,P106,Organic Bananas 1kg,Cheddar Cheese 200g - Organic Bananas 1kg,38,0.018701
+P105,Cheddar Cheese 200g,P120,Toilet Paper 6pk,Cheddar Cheese 200g - Toilet Paper 6pk,38,0.018701
+P107,Crisp Apples 1kg,P108,Arabica Coffee 250g,Crisp Apples 1kg - Arabica Coffee 250g,38,0.018701
+P107,Crisp Apples 1kg,P118,Sparkling Water 1.5L,Crisp Apples 1kg - Sparkling Water 1.5L,38,0.018701
+P108,Arabica Coffee 250g,P118,Sparkling Water 1.5L,Arabica Coffee 250g - Sparkling Water 1.5L,37,0.018209
+P108,Arabica Coffee 250g,P114,Strawberry Jam 340g,Arabica Coffee 250g - Strawberry Jam 340g,37,0.018209
+P105,Cheddar Cheese 200g,P112,Greek Yogurt 500g,Cheddar Cheese 200g - Greek Yogurt 500g,37,0.018209
+P105,Cheddar Cheese 200g,P114,Strawberry Jam 340g,Cheddar Cheese 200g - Strawberry Jam 340g,37,0.018209
+P107,Crisp Apples 1kg,P112,Greek Yogurt 500g,Crisp Apples 1kg - Greek Yogurt 500g,37,0.018209
+P106,Organic Bananas 1kg,P108,Arabica Coffee 250g,Organic Bananas 1kg - Arabica Coffee 250g,37,0.018209
+P106,Organic Bananas 1kg,P117,Dark Chocolate 100g,Organic Bananas 1kg - Dark Chocolate 100g,37,0.018209
+P113,Rolled Oats 1kg,P114,Strawberry Jam 340g,Rolled Oats 1kg - Strawberry Jam 340g,37,0.018209
+P103,Salted Butter 250g,P117,Dark Chocolate 100g,Salted Butter 250g - Dark Chocolate 100g,37,0.018209
+P110,White Sugar 1kg,P114,Strawberry Jam 340g,White Sugar 1kg - Strawberry Jam 340g,37,0.018209
+P102,Brown Bread 400g,P117,Dark Chocolate 100g,Brown Bread 400g - Dark Chocolate 100g,36,0.017717
+P112,Greek Yogurt 500g,P116,Potato Chips 150g,Greek Yogurt 500g - Potato Chips 150g,36,0.017717
+P113,Rolled Oats 1kg,P115,Peanut Butter 400g,Rolled Oats 1kg - Peanut Butter 400g,36,0.017717
+P114,Strawberry Jam 340g,P120,Toilet Paper 6pk,Strawberry Jam 340g - Toilet Paper 6pk,36,0.017717
+P105,Cheddar Cheese 200g,P109,English Tea Bags 100pk,Cheddar Cheese 200g - English Tea Bags 100pk,35,0.017224
+P107,Crisp Apples 1kg,P113,Rolled Oats 1kg,Crisp Apples 1kg - Rolled Oats 1kg,35,0.017224
+P113,Rolled Oats 1kg,P120,Toilet Paper 6pk,Rolled Oats 1kg - Toilet Paper 6pk,35,0.017224
+P110,White Sugar 1kg,P118,Sparkling Water 1.5L,White Sugar 1kg - Sparkling Water 1.5L,35,0.017224
+P105,Cheddar Cheese 200g,P111,Flour All Purpose 1kg,Cheddar Cheese 200g - Flour All Purpose 1kg,34,0.016732
+P111,Flour All Purpose 1kg,P113,Rolled Oats 1kg,Flour All Purpose 1kg - Rolled Oats 1kg,34,0.016732
+P106,Organic Bananas 1kg,P114,Strawberry Jam 340g,Organic Bananas 1kg - Strawberry Jam 340g,34,0.016732
+P118,Sparkling Water 1.5L,P119,Orange Juice 1L,Sparkling Water 1.5L - Orange Juice 1L,34,0.016732
+P114,Strawberry Jam 340g,P118,Sparkling Water 1.5L,Strawberry Jam 340g - Sparkling Water 1.5L,34,0.016732
+P105,Cheddar Cheese 200g,P113,Rolled Oats 1kg,Cheddar Cheese 200g - Rolled Oats 1kg,33,0.01624
+P104,Farm Eggs 12pk,P119,Orange Juice 1L,Farm Eggs 12pk - Orange Juice 1L,33,0.01624
+P104,Farm Eggs 12pk,P120,Toilet Paper 6pk,Farm Eggs 12pk - Toilet Paper 6pk,33,0.01624
+P111,Flour All Purpose 1kg,P112,Greek Yogurt 500g,Flour All Purpose 1kg - Greek Yogurt 500g,33,0.01624
+P112,Greek Yogurt 500g,P115,Peanut Butter 400g,Greek Yogurt 500g - Peanut Butter 400g,33,0.01624
+P113,Rolled Oats 1kg,P118,Sparkling Water 1.5L,Rolled Oats 1kg - Sparkling Water 1.5L,33,0.01624
+P110,White Sugar 1kg,P119,Orange Juice 1L,White Sugar 1kg - Orange Juice 1L,33,0.01624
+P101,Whole Milk 1L,P117,Dark Chocolate 100g,Whole Milk 1L - Dark Chocolate 100g,33,0.01624
+P108,Arabica Coffee 250g,P112,Greek Yogurt 500g,Arabica Coffee 250g - Greek Yogurt 500g,32,0.015748
+P109,English Tea Bags 100pk,P116,Potato Chips 150g,English Tea Bags 100pk - Potato Chips 150g,32,0.015748
+P109,English Tea Bags 100pk,P114,Strawberry Jam 340g,English Tea Bags 100pk - Strawberry Jam 340g,32,0.015748
+P112,Greek Yogurt 500g,P114,Strawberry Jam 340g,Greek Yogurt 500g - Strawberry Jam 340g,32,0.015748
+P106,Organic Bananas 1kg,P119,Orange Juice 1L,Organic Bananas 1kg - Orange Juice 1L,32,0.015748
+P106,Organic Bananas 1kg,P115,Peanut Butter 400g,Organic Bananas 1kg - Peanut Butter 400g,32,0.015748
+P108,Arabica Coffee 250g,P111,Flour All Purpose 1kg,Arabica Coffee 250g - Flour All Purpose 1kg,31,0.015256
+P108,Arabica Coffee 250g,P120,Toilet Paper 6pk,Arabica Coffee 250g - Toilet Paper 6pk,31,0.015256
+P105,Cheddar Cheese 200g,P115,Peanut Butter 400g,Cheddar Cheese 200g - Peanut Butter 400g,31,0.015256
+P107,Crisp Apples 1kg,P109,English Tea Bags 100pk,Crisp Apples 1kg - English Tea Bags 100pk,31,0.015256
+P107,Crisp Apples 1kg,P120,Toilet Paper 6pk,Crisp Apples 1kg - Toilet Paper 6pk,31,0.015256
+P109,English Tea Bags 100pk,P112,Greek Yogurt 500g,English Tea Bags 100pk - Greek Yogurt 500g,31,0.015256
+P109,English Tea Bags 100pk,P120,Toilet Paper 6pk,English Tea Bags 100pk - Toilet Paper 6pk,31,0.015256
+P104,Farm Eggs 12pk,P108,Arabica Coffee 250g,Farm Eggs 12pk - Arabica Coffee 250g,31,0.015256
+P111,Flour All Purpose 1kg,P116,Potato Chips 150g,Flour All Purpose 1kg - Potato Chips 150g,31,0.015256
+P112,Greek Yogurt 500g,P120,Toilet Paper 6pk,Greek Yogurt 500g - Toilet Paper 6pk,31,0.015256
+P114,Strawberry Jam 340g,P115,Peanut Butter 400g,Strawberry Jam 340g - Peanut Butter 400g,31,0.015256
+P110,White Sugar 1kg,P115,Peanut Butter 400g,White Sugar 1kg - Peanut Butter 400g,31,0.015256
+P110,White Sugar 1kg,P116,Potato Chips 150g,White Sugar 1kg - Potato Chips 150g,31,0.015256
+P108,Arabica Coffee 250g,P109,English Tea Bags 100pk,Arabica Coffee 250g - English Tea Bags 100pk,30,0.014764
+P108,Arabica Coffee 250g,P116,Potato Chips 150g,Arabica Coffee 250g - Potato Chips 150g,30,0.014764
+P108,Arabica Coffee 250g,P113,Rolled Oats 1kg,Arabica Coffee 250g - Rolled Oats 1kg,30,0.014764
+P107,Crisp Apples 1kg,P119,Orange Juice 1L,Crisp Apples 1kg - Orange Juice 1L,30,0.014764
+P111,Flour All Purpose 1kg,P114,Strawberry Jam 340g,Flour All Purpose 1kg - Strawberry Jam 340g,30,0.014764
+P106,Organic Bananas 1kg,P111,Flour All Purpose 1kg,Organic Bananas 1kg - Flour All Purpose 1kg,30,0.014764
+P114,Strawberry Jam 340g,P116,Potato Chips 150g,Strawberry Jam 340g - Potato Chips 150g,30,0.014764
+P110,White Sugar 1kg,P117,Dark Chocolate 100g,White Sugar 1kg - Dark Chocolate 100g,30,0.014764
+P110,White Sugar 1kg,P120,Toilet Paper 6pk,White Sugar 1kg - Toilet Paper 6pk,30,0.014764
+P105,Cheddar Cheese 200g,P119,Orange Juice 1L,Cheddar Cheese 200g - Orange Juice 1L,29,0.014272
+P107,Crisp Apples 1kg,P111,Flour All Purpose 1kg,Crisp Apples 1kg - Flour All Purpose 1kg,29,0.014272
+P117,Dark Chocolate 100g,P118,Sparkling Water 1.5L,Dark Chocolate 100g - Sparkling Water 1.5L,29,0.014272
+P104,Farm Eggs 12pk,P117,Dark Chocolate 100g,Farm Eggs 12pk - Dark Chocolate 100g,29,0.014272
+P106,Organic Bananas 1kg,P120,Toilet Paper 6pk,Organic Bananas 1kg - Toilet Paper 6pk,29,0.014272
+P115,Peanut Butter 400g,P116,Potato Chips 150g,Peanut Butter 400g - Potato Chips 150g,29,0.014272
+P114,Strawberry Jam 340g,P117,Dark Chocolate 100g,Strawberry Jam 340g - Dark Chocolate 100g,29,0.014272
+P110,White Sugar 1kg,P111,Flour All Purpose 1kg,White Sugar 1kg - Flour All Purpose 1kg,29,0.014272
+P108,Arabica Coffee 250g,P117,Dark Chocolate 100g,Arabica Coffee 250g - Dark Chocolate 100g,28,0.01378
+P104,Farm Eggs 12pk,P109,English Tea Bags 100pk,Farm Eggs 12pk - English Tea Bags 100pk,28,0.01378
+P116,Potato Chips 150g,P117,Dark Chocolate 100g,Potato Chips 150g - Dark Chocolate 100g,28,0.01378
+P116,Potato Chips 150g,P120,Toilet Paper 6pk,Potato Chips 150g - Toilet Paper 6pk,28,0.01378
+P118,Sparkling Water 1.5L,P120,Toilet Paper 6pk,Sparkling Water 1.5L - Toilet Paper 6pk,28,0.01378
+P105,Cheddar Cheese 200g,P117,Dark Chocolate 100g,Cheddar Cheese 200g - Dark Chocolate 100g,27,0.013287
+P107,Crisp Apples 1kg,P114,Strawberry Jam 340g,Crisp Apples 1kg - Strawberry Jam 340g,27,0.013287
+P109,English Tea Bags 100pk,P111,Flour All Purpose 1kg,English Tea Bags 100pk - Flour All Purpose 1kg,27,0.013287
+P109,English Tea Bags 100pk,P118,Sparkling Water 1.5L,English Tea Bags 100pk - Sparkling Water 1.5L,27,0.013287
+P116,Potato Chips 150g,P119,Orange Juice 1L,Potato Chips 150g - Orange Juice 1L,27,0.013287
+P101,Whole Milk 1L,P902,Imported Saffron 1g,Whole Milk 1L - Imported Saffron 1g,27,0.013287
+P108,Arabica Coffee 250g,P119,Orange Juice 1L,Arabica Coffee 250g - Orange Juice 1L,26,0.012795
+P102,Brown Bread 400g,P901,Artisanal Truffle Oil 100ml,Brown Bread 400g - Artisanal Truffle Oil 100ml,26,0.012795
+P104,Farm Eggs 12pk,P111,Flour All Purpose 1kg,Farm Eggs 12pk - Flour All Purpose 1kg,26,0.012795
+P113,Rolled Oats 1kg,P117,Dark Chocolate 100g,Rolled Oats 1kg - Dark Chocolate 100g,26,0.012795
+P107,Crisp Apples 1kg,P115,Peanut Butter 400g,Crisp Apples 1kg - Peanut Butter 400g,25,0.012303
+P109,English Tea Bags 100pk,P115,Peanut Butter 400g,English Tea Bags 100pk - Peanut Butter 400g,25,0.012303
+P111,Flour All Purpose 1kg,P120,Toilet Paper 6pk,Flour All Purpose 1kg - Toilet Paper 6pk,25,0.012303
+P112,Greek Yogurt 500g,P117,Dark Chocolate 100g,Greek Yogurt 500g - Dark Chocolate 100g,25,0.012303
+P106,Organic Bananas 1kg,P109,English Tea Bags 100pk,Organic Bananas 1kg - English Tea Bags 100pk,25,0.012303
+P115,Peanut Butter 400g,P118,Sparkling Water 1.5L,Peanut Butter 400g - Sparkling Water 1.5L,25,0.012303
+P103,Salted Butter 250g,P901,Artisanal Truffle Oil 100ml,Salted Butter 250g - Artisanal Truffle Oil 100ml,25,0.012303
+P103,Salted Butter 250g,P902,Imported Saffron 1g,Salted Butter 250g - Imported Saffron 1g,25,0.012303
+P102,Brown Bread 400g,P903,Organic Quinoa 500g,Brown Bread 400g - Organic Quinoa 500g,24,0.011811
+P107,Crisp Apples 1kg,P117,Dark Chocolate 100g,Crisp Apples 1kg - Dark Chocolate 100g,24,0.011811
+P109,English Tea Bags 100pk,P119,Orange Juice 1L,English Tea Bags 100pk - Orange Juice 1L,24,0.011811
+P112,Greek Yogurt 500g,P119,Orange Juice 1L,Greek Yogurt 500g - Orange Juice 1L,24,0.011811
+P114,Strawberry Jam 340g,P119,Orange Juice 1L,Strawberry Jam 340g - Orange Juice 1L,24,0.011811
+P108,Arabica Coffee 250g,P115,Peanut Butter 400g,Arabica Coffee 250g - Peanut Butter 400g,23,0.011319
+P109,English Tea Bags 100pk,P113,Rolled Oats 1kg,English Tea Bags 100pk - Rolled Oats 1kg,23,0.011319
+P101,Whole Milk 1L,P903,Organic Quinoa 500g,Whole Milk 1L - Organic Quinoa 500g,23,0.011319
+P113,Rolled Oats 1kg,P119,Orange Juice 1L,Rolled Oats 1kg - Orange Juice 1L,22,0.010827
+P103,Salted Butter 250g,P903,Organic Quinoa 500g,Salted Butter 250g - Organic Quinoa 500g,22,0.010827
+P102,Brown Bread 400g,P902,Imported Saffron 1g,Brown Bread 400g - Imported Saffron 1g,21,0.010335
+P117,Dark Chocolate 100g,P120,Toilet Paper 6pk,Dark Chocolate 100g - Toilet Paper 6pk,21,0.010335
+P104,Farm Eggs 12pk,P115,Peanut Butter 400g,Farm Eggs 12pk - Peanut Butter 400g,21,0.010335
+P115,Peanut Butter 400g,P120,Toilet Paper 6pk,Peanut Butter 400g - Toilet Paper 6pk,21,0.010335
+P111,Flour All Purpose 1kg,P117,Dark Chocolate 100g,Flour All Purpose 1kg - Dark Chocolate 100g,20,0.009843
+P110,White Sugar 1kg,P902,Imported Saffron 1g,White Sugar 1kg - Imported Saffron 1g,20,0.009843
+P117,Dark Chocolate 100g,P119,Orange Juice 1L,Dark Chocolate 100g - Orange Juice 1L,19,0.00935
+P115,Peanut Butter 400g,P117,Dark Chocolate 100g,Peanut Butter 400g - Dark Chocolate 100g,19,0.00935
+P115,Peanut Butter 400g,P119,Orange Juice 1L,Peanut Butter 400g - Orange Juice 1L,19,0.00935
+P119,Orange Juice 1L,P120,Toilet Paper 6pk,Orange Juice 1L - Toilet Paper 6pk,18,0.008858
+P106,Organic Bananas 1kg,P903,Organic Quinoa 500g,Organic Bananas 1kg - Organic Quinoa 500g,18,0.008858
+P109,English Tea Bags 100pk,P117,Dark Chocolate 100g,English Tea Bags 100pk - Dark Chocolate 100g,17,0.008366
+P111,Flour All Purpose 1kg,P118,Sparkling Water 1.5L,Flour All Purpose 1kg - Sparkling Water 1.5L,17,0.008366
+P112,Greek Yogurt 500g,P903,Organic Quinoa 500g,Greek Yogurt 500g - Organic Quinoa 500g,17,0.008366
+P113,Rolled Oats 1kg,P903,Organic Quinoa 500g,Rolled Oats 1kg - Organic Quinoa 500g,17,0.008366
+P111,Flour All Purpose 1kg,P119,Orange Juice 1L,Flour All Purpose 1kg - Orange Juice 1L,16,0.007874
+P111,Flour All Purpose 1kg,P115,Peanut Butter 400g,Flour All Purpose 1kg - Peanut Butter 400g,16,0.007874
+P114,Strawberry Jam 340g,P901,Artisanal Truffle Oil 100ml,Strawberry Jam 340g - Artisanal Truffle Oil 100ml,16,0.007874
+P106,Organic Bananas 1kg,P902,Imported Saffron 1g,Organic Bananas 1kg - Imported Saffron 1g,15,0.007382
+P116,Potato Chips 150g,P903,Organic Quinoa 500g,Potato Chips 150g - Organic Quinoa 500g,15,0.007382
+P113,Rolled Oats 1kg,P902,Imported Saffron 1g,Rolled Oats 1kg - Imported Saffron 1g,15,0.007382
+P110,White Sugar 1kg,P901,Artisanal Truffle Oil 100ml,White Sugar 1kg - Artisanal Truffle Oil 100ml,15,0.007382
+P110,White Sugar 1kg,P903,Organic Quinoa 500g,White Sugar 1kg - Organic Quinoa 500g,15,0.007382
+P112,Greek Yogurt 500g,P902,Imported Saffron 1g,Greek Yogurt 500g - Imported Saffron 1g,14,0.00689
+P101,Whole Milk 1L,P901,Artisanal Truffle Oil 100ml,Whole Milk 1L - Artisanal Truffle Oil 100ml,14,0.00689
+P104,Farm Eggs 12pk,P901,Artisanal Truffle Oil 100ml,Farm Eggs 12pk - Artisanal Truffle Oil 100ml,13,0.006398
+P106,Organic Bananas 1kg,P901,Artisanal Truffle Oil 100ml,Organic Bananas 1kg - Artisanal Truffle Oil 100ml,13,0.006398
+P114,Strawberry Jam 340g,P902,Imported Saffron 1g,Strawberry Jam 340g - Imported Saffron 1g,13,0.006398
+P104,Farm Eggs 12pk,P902,Imported Saffron 1g,Farm Eggs 12pk - Imported Saffron 1g,12,0.005906
+P112,Greek Yogurt 500g,P901,Artisanal Truffle Oil 100ml,Greek Yogurt 500g - Artisanal Truffle Oil 100ml,12,0.005906
+P116,Potato Chips 150g,P901,Artisanal Truffle Oil 100ml,Potato Chips 150g - Artisanal Truffle Oil 100ml,12,0.005906
+P109,English Tea Bags 100pk,P902,Imported Saffron 1g,English Tea Bags 100pk - Imported Saffron 1g,11,0.005413
+P116,Potato Chips 150g,P902,Imported Saffron 1g,Potato Chips 150g - Imported Saffron 1g,11,0.005413
+P118,Sparkling Water 1.5L,P901,Artisanal Truffle Oil 100ml,Sparkling Water 1.5L - Artisanal Truffle Oil 100ml,11,0.005413
+P114,Strawberry Jam 340g,P903,Organic Quinoa 500g,Strawberry Jam 340g - Organic Quinoa 500g,11,0.005413
+P118,Sparkling Water 1.5L,P903,Organic Quinoa 500g,Sparkling Water 1.5L - Organic Quinoa 500g,10,0.004921
+P108,Arabica Coffee 250g,P901,Artisanal Truffle Oil 100ml,Arabica Coffee 250g - Artisanal Truffle Oil 100ml,9,0.004429
+P108,Arabica Coffee 250g,P902,Imported Saffron 1g,Arabica Coffee 250g - Imported Saffron 1g,9,0.004429
+P108,Arabica Coffee 250g,P903,Organic Quinoa 500g,Arabica Coffee 250g - Organic Quinoa 500g,9,0.004429
+P113,Rolled Oats 1kg,P901,Artisanal Truffle Oil 100ml,Rolled Oats 1kg - Artisanal Truffle Oil 100ml,9,0.004429
+P118,Sparkling Water 1.5L,P902,Imported Saffron 1g,Sparkling Water 1.5L - Imported Saffron 1g,9,0.004429
+P109,English Tea Bags 100pk,P903,Organic Quinoa 500g,English Tea Bags 100pk - Organic Quinoa 500g,8,0.003937
+P115,Peanut Butter 400g,P901,Artisanal Truffle Oil 100ml,Peanut Butter 400g - Artisanal Truffle Oil 100ml,8,0.003937
+P104,Farm Eggs 12pk,P903,Organic Quinoa 500g,Farm Eggs 12pk - Organic Quinoa 500g,7,0.003445
+P105,Cheddar Cheese 200g,P903,Organic Quinoa 500g,Cheddar Cheese 200g - Organic Quinoa 500g,6,0.002953
+P117,Dark Chocolate 100g,P903,Organic Quinoa 500g,Dark Chocolate 100g - Organic Quinoa 500g,5,0.002461
+P105,Cheddar Cheese 200g,P901,Artisanal Truffle Oil 100ml,Cheddar Cheese 200g - Artisanal Truffle Oil 100ml,4,0.001969
+P107,Crisp Apples 1kg,P902,Imported Saffron 1g,Crisp Apples 1kg - Imported Saffron 1g,4,0.001969
+P111,Flour All Purpose 1kg,P901,Artisanal Truffle Oil 100ml,Flour All Purpose 1kg - Artisanal Truffle Oil 100ml,4,0.001969
+P111,Flour All Purpose 1kg,P903,Organic Quinoa 500g,Flour All Purpose 1kg - Organic Quinoa 500g,4,0.001969
+P119,Orange Juice 1L,P902,Imported Saffron 1g,Orange Juice 1L - Imported Saffron 1g,4,0.001969
+P115,Peanut Butter 400g,P903,Organic Quinoa 500g,Peanut Butter 400g - Organic Quinoa 500g,4,0.001969
+P120,Toilet Paper 6pk,P902,Imported Saffron 1g,Toilet Paper 6pk - Imported Saffron 1g,4,0.001969
+P120,Toilet Paper 6pk,P903,Organic Quinoa 500g,Toilet Paper 6pk - Organic Quinoa 500g,4,0.001969
+P901,Artisanal Truffle Oil 100ml,P903,Organic Quinoa 500g,Artisanal Truffle Oil 100ml - Organic Quinoa 500g,3,0.001476
+P107,Crisp Apples 1kg,P903,Organic Quinoa 500g,Crisp Apples 1kg - Organic Quinoa 500g,3,0.001476
+P117,Dark Chocolate 100g,P901,Artisanal Truffle Oil 100ml,Dark Chocolate 100g - Artisanal Truffle Oil 100ml,3,0.001476
+P117,Dark Chocolate 100g,P902,Imported Saffron 1g,Dark Chocolate 100g - Imported Saffron 1g,3,0.001476
+P109,English Tea Bags 100pk,P901,Artisanal Truffle Oil 100ml,English Tea Bags 100pk - Artisanal Truffle Oil 100ml,3,0.001476
+P111,Flour All Purpose 1kg,P902,Imported Saffron 1g,Flour All Purpose 1kg - Imported Saffron 1g,3,0.001476
+P119,Orange Juice 1L,P901,Artisanal Truffle Oil 100ml,Orange Juice 1L - Artisanal Truffle Oil 100ml,3,0.001476
+P119,Orange Juice 1L,P903,Organic Quinoa 500g,Orange Juice 1L - Organic Quinoa 500g,3,0.001476
+P115,Peanut Butter 400g,P902,Imported Saffron 1g,Peanut Butter 400g - Imported Saffron 1g,3,0.001476
+P901,Artisanal Truffle Oil 100ml,P902,Imported Saffron 1g,Artisanal Truffle Oil 100ml - Imported Saffron 1g,2,0.000984
+P902,Imported Saffron 1g,P903,Organic Quinoa 500g,Imported Saffron 1g - Organic Quinoa 500g,2,0.000984
+P120,Toilet Paper 6pk,P901,Artisanal Truffle Oil 100ml,Toilet Paper 6pk - Artisanal Truffle Oil 100ml,2,0.000984
+P105,Cheddar Cheese 200g,P902,Imported Saffron 1g,Cheddar Cheese 200g - Imported Saffron 1g,1,0.000492
+P107,Crisp Apples 1kg,P901,Artisanal Truffle Oil 100ml,Crisp Apples 1kg - Artisanal Truffle Oil 100ml,1,0.000492
