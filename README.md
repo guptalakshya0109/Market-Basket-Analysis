@@ -1,6 +1,8 @@
 # Market Basket Analysis Using Python, Oracle SQL & Power BI
 ### HCL Tech Academic Project Submission | Production Release 2026
 
+**Live Interactive Dashboard:** [https://guptalakshya0109.github.io/Market-Basket-Analysis/](https://guptalakshya0109.github.io/Market-Basket-Analysis/)
+
 ![Star Schema Architecture](diagrams/ER_Star_Schema.png)
 
 ## 1. Project Overview & Business Objectives
